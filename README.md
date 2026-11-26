@@ -1,7 +1,7 @@
-[IG-SL]: https://fouadraheb.com/dl/storage/ipa/1794250144993-bnwzh/com.burbn.instagram_454.1.0_regram_7.0.1_sl.ipa
-[IG-SL-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1794250144993-iap5o/com.burbn.instagram_454.1.0_regram_7.0.1_sl_noplugs.ipa
-[IG-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1794250144992-sebkf/com.fouadraheb.regram_454.1.0_regram_7.0.1_sl.ipa
-[IG-TS]: https://fouadraheb.com/dl/storage/ipa/1794250144990-vwzjc/com.burbn.instagram_454.1.0_regram_7.0.1_ts.ipa
+[IG-SL]: https://fouadraheb.com/dl/storage/ipa/1795720947722-4c4dm/com.burbn.instagram_457.0.0_regram_7.2_sl.ipa
+[IG-SL-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1795720947722-ymfiz/com.burbn.instagram_457.0.0_regram_7.2_sl_noplugs.ipa
+[IG-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1795720947721-cdfej/com.fouadraheb.regram_457.0.0_regram_7.2_sl.ipa
+[IG-TS]: https://fouadraheb.com/dl/storage/ipa/1795720947720-lq31d/com.burbn.instagram_457.0.0_regram_7.2_ts.ipa
 
 [changelogs-link]: https://apt.fouadraheb.com/package/com.fouadraheb.regram/changelogs
 [flekstore-link]: https://flekstore.com/wa
@@ -26,10 +26,10 @@ Add __[https://apt.fouadraheb.com](https://apt.fouadraheb.com)__ to your Cydia/Z
 
     | Application | Bundle | Version | Regram |
     | ------------------ |:---------:|:------:|:------:|
-    | [Instagram][IG-SL] | com.burbn.instagram | 454.1 | 7.0.1 |
-    | [Instagram - No-Plugins][IG-SL-NoPlugins] | com.burbn.instagram | 454.1 | 7.0.1 |
-    | [Instagram - Duplicate][IG-SL-Duplicate] | com.fouadraheb.regram | 454.1 | 7.0.1 |
-    | [Instagram - TrollStore][IG-TS] | com.burbn.instagram | 454.1 | 7.0.1 |
+    | [Instagram][IG-SL] | com.burbn.instagram | 457.0 | 7.2 |
+    | [Instagram - No-Plugins][IG-SL-NoPlugins] | com.burbn.instagram | 457.0 | 7.2 |
+    | [Instagram - Duplicate][IG-SL-Duplicate] | com.fouadraheb.regram | 457.0 | 7.2 |
+    | [Instagram - TrollStore][IG-TS] | com.burbn.instagram | 457.0 | 7.2 |
 
     <sup>If you have a paid certificate, you need to use original version and sign it with a Distribution/Ad-Hoc certificate to get notifications.</sup>
     
