@@ -1,7 +1,7 @@
-[IG-SL]: https://fouadraheb.com/dl/storage/ipa/1796246348073-00762/com.burbn.instagram_457.0.0_regram_7.3_sl.ipa
-[IG-SL-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1796246348073-6p3kj/com.burbn.instagram_457.0.0_regram_7.3_sl_noplugs.ipa
-[IG-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796246348073-tromm/com.fouadraheb.regram_457.0.0_regram_7.3_sl.ipa
-[IG-TS]: https://fouadraheb.com/dl/storage/ipa/1796246348072-ug60l/com.burbn.instagram_457.0.0_regram_7.3_ts.ipa
+[IG-SL]: https://fouadraheb.com/dl/storage/ipa/1796924957495-m8r8k/com.burbn.instagram_458.0.0_regram_7.4_sl.ipa
+[IG-SL-NoPlugins]: https://fouadraheb.com/dl/storage/ipa/1796924957495-ufrnb/com.burbn.instagram_458.0.0_regram_7.4_sl_noplugs.ipa
+[IG-SL-Duplicate]: https://fouadraheb.com/dl/storage/ipa/1796924957495-wmfwz/com.fouadraheb.regram_458.0.0_regram_7.4_sl.ipa
+[IG-TS]: https://fouadraheb.com/dl/storage/ipa/1796924957494-00ofk/com.burbn.instagram_458.0.0_regram_7.4_ts.ipa
 
 [changelogs-link]: https://apt.fouadraheb.com/package/com.fouadraheb.regram/changelogs
 [flekstore-link]: https://flekstore.com/wa
@@ -26,10 +26,10 @@ Add __[https://apt.fouadraheb.com](https://apt.fouadraheb.com)__ to your Cydia/Z
 
     | Application | Bundle | Version | Regram |
     | ------------------ |:---------:|:------:|:------:|
-    | [Instagram][IG-SL] | com.burbn.instagram | 457.0 | 7.3 |
-    | [Instagram - No-Plugins][IG-SL-NoPlugins] | com.burbn.instagram | 457.0 | 7.3 |
-    | [Instagram - Duplicate][IG-SL-Duplicate] | com.fouadraheb.regram | 457.0 | 7.3 |
-    | [Instagram - TrollStore][IG-TS] | com.burbn.instagram | 457.0 | 7.3 |
+    | [Instagram][IG-SL] | com.burbn.instagram | 457.0 | 7.4 |
+    | [Instagram - No-Plugins][IG-SL-NoPlugins] | com.burbn.instagram | 457.0 | 7.4 |
+    | [Instagram - Duplicate][IG-SL-Duplicate] | com.fouadraheb.regram | 457.0 | 7.4 |
+    | [Instagram - TrollStore][IG-TS] | com.burbn.instagram | 457.0 | 7.4 |
 
     <sup>If you have a paid certificate, you need to use original version and sign it with a Distribution/Ad-Hoc certificate to get notifications.</sup>
     
